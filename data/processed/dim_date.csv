@@ -22,3 +22,4 @@ date_id,date,day,month,year,day_of_week,is_weekend
 2026-12-02,2026-12-02,2,12,2026,Wednesday,0
 2026-12-03,2026-12-03,3,12,2026,Thursday,0
 2026-12-04,2026-12-04,4,12,2026,Friday,0
+2026-12-05,2026-12-05,5,12,2026,Saturday,1
