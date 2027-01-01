@@ -50,3 +50,4 @@ date_id,date,day,month,year,day_of_week,is_weekend
 2026-12-30,2026-12-30,30,12,2026,Wednesday,0
 2026-12-31,2026-12-31,31,12,2026,Thursday,0
 2027-01-01,2027-01-01,1,1,2027,Friday,0
+2027-01-02,2027-01-02,2,1,2027,Saturday,1
